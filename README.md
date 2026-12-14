@@ -10,32 +10,63 @@
  <p><strong>Note:</strong> For reasons concerning security and privacy the source code for this project will not be made available.</p>
 </div>
 
-# Demo
+## Demo
 Live site: [pmg-hotel.co.za](pmg-hotel.co.za)
 
 
 
 
-# My Contributions
+## My Contributions
+
+### Front-End Development
 * Implemented frontend functionality and user interfaces for various pages including but not limited to the:
   * Homepage hero section
   * Room booking menu
   * Administrative dashboards & management pages
- 
+
+ ### UI Design
 * Created the high-level designs for the hero section, login page, and the signup page.
-* Used Figma to design the website structure and to create wireframes & mockups of the various pages of the platform. Below are some of the initial designs and wireframes I developed.
+* Used Figma to design the website structure and to create wireframes & mockups of the various pages of the platform. Below are some of the designs and wireframes I developed.
 
-<table>
-  <tr>
-    <th></th>
-  </tr>
-  <tr>
-    
-  </tr>
-</table>
+<div align="center">
+ <h4>Page Designs</h4>
+  <table>
+    <tr>
+      <th>Page</th>
+      <th>Wireframe</th>
+      <th>Design Mockup</th>
+    </tr>
+    <tr>
+     <td>Hotel Rooms Page</td>
+     <td></td>
+     <td></td>
+    </tr>
+    <tr>
+     <td>Room Details Page</td>
+     <td></td>
+     <td></td>
+    </tr>
+    <tr>
+      <td>Homepage</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Login Page</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+     <td>Signup Page</td>
+     <td></td>
+     <td></td>
+    </tr>
+  </table>
+</div>
 
-# Other Contributors
+## Team
 * Team Lead: [Tumisang](https://github.com/TumisangTsheole)
+* Front-end Developer: [Dion](https://github.com/hypertext1)
 * Front-end Developer: [Takunda](https://github.com/TK-exeNotFound)
 * Front-end Developer: [@fr3d700](https://github.com/fr3d700)
 * Back-end Developer: [Sibusiso](https://github.com/CSh0113)
