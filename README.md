@@ -1,4 +1,5 @@
 # Hotel-Management-Platform
+
 <div align="center" >
  <img src="images/Screenshot 2026-12-14 124523.png" alt="the hero of the website, possessing an image of a hotel room as the background and an information card about the room in question as well as a button to allow a user to book the room." height="300">
 </div>
@@ -13,18 +14,19 @@
 ## Demo
 Live site: [pmg-hotel.co.za](pmg-hotel.co.za)
 
-
-
+<!-- ? -->
 
 ## My Contributions
 
 ### Front-End Development
+
 * Implemented frontend functionality and user interfaces for various pages including but not limited to the:
   * Homepage hero section
   * Room booking menu
   * Administrative dashboards & management pages
 
- ### UI Design
+### UI Design
+
 * Created the high-level designs for the hero section, login page, and the signup page.
 * Used Figma to design the website structure and to create wireframes & mockups of the various pages of the platform. Below are some of the designs and wireframes I developed.
 
@@ -65,6 +67,7 @@ Live site: [pmg-hotel.co.za](pmg-hotel.co.za)
 </div>
 
 ## Team
+
 * Team Lead: [Tumisang](https://github.com/TumisangTsheole)
 * Front-end Developer: [Dion](https://github.com/hypertext1)
 * Front-end Developer: [Takunda](https://github.com/TK-exeNotFound)
