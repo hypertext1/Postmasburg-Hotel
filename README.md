@@ -1,8 +1,14 @@
 # Hotel-Management-Platform
-A hotel management platform featuring room booking, food ordering, and delivery services for Postmasburg Hotel. Built with React, the platform leverages component-based architecture to allow for faster development and to deliver more maintainable software.
+<div align="center" >
+ <img src="images/Screenshot 2026-12-14 124523.png" alt="the hero of the website, possessing an image of a hotel room as the background and an information card about the room in question as well as a button to allow a user to book the room." height="300">
+</div>
+<br>
 
-<strong>Note:</strong> For reasons concerning security and privacy the source code for this project will not be made available.
+<div>
+ <p>A hotel management platform featuring room booking, food ordering, and delivery services for Postmasburg Hotel. Built with React, the platform leverages component-based architecture to allow for faster development and to deliver more maintainable software.</p>
 
+ <p><strong>Note:</strong> For reasons concerning security and privacy the source code for this project will not be made available.</p>
+</div>
 
 # Demo
 Live site: [pmg-hotel.co.za](pmg-hotel.co.za)
