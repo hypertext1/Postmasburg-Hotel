@@ -12,7 +12,7 @@
 </div>
 
 ## Demo
-Live site: [pmg-hotel.co.za](pmg-hotel.co.za)
+Live site: [pmg-hotel.co.za](https://pmg-hotel.co.za)
 
 <!-- ? -->
 
