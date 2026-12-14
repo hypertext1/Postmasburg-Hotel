@@ -1,4 +1,4 @@
-# Hotel-Management-Platform
+# pmg-hotel.co.za: Hotel-Management-Platform
 
 <div align="center" >
  <img src="images/homepage.png" alt="the hero of the website, possessing an image of a hotel room as the background and an information card about the room in question as well as a button to allow a user to book the room." height="300">
