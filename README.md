@@ -1,7 +1,7 @@
 # Hotel-Management-Platform
 
 <div align="center" >
- <img src="images/Screenshot 2026-12-14 124523.png" alt="the hero of the website, possessing an image of a hotel room as the background and an information card about the room in question as well as a button to allow a user to book the room." height="300">
+ <img src="images/homepage.png" alt="the hero of the website, possessing an image of a hotel room as the background and an information card about the room in question as well as a button to allow a user to book the room." height="300">
 </div>
 <br>
 
