@@ -8,7 +8,7 @@
  <img src="images/homepage.png" alt="the hero of the website, possessing an image of a hotel room as the background and an information card about the room in question as well as a button to allow a user to book the room." height="300">
 </div>
 <br>
-<p><strong>Note:</strong> For reasons concerning security and privacy the source code for this project will not be made available.</p>
+<p><strong>Note:</strong> The platform's source code is maintained in a private repository, this repository only serves as a public showcase of the project and my role within it.</p>
 
 ## Demo
 Live site: [pmg-hotel.co.za](https://pmg-hotel.co.za)
