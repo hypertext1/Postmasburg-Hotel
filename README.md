@@ -36,6 +36,8 @@ Live site: [pmg-hotel.co.za](https://pmg-hotel.co.za)
   </div>
 </div>
 
+<!-- # Challenges -->
+
 ## Team
 
 * Team Lead: [Tumisang](https://github.com/TumisangTsheole)
