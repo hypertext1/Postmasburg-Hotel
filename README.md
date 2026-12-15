@@ -37,11 +37,3 @@ Live site: [pmg-hotel.co.za](https://pmg-hotel.co.za)
 </div>
 
 <!-- # Challenges -->
-
-## Team
-
-* Team Lead: [Tumisang](https://github.com/TumisangTsheole)
-* Front-end Developer: [Dion](https://github.com/hypertext1)
-* Front-end Developer: [Takunda](https://github.com/TK-exeNotFound)
-* Front-end Developer: [@fr3d700](https://github.com/fr3d700)
-* Back-end Developer: [Sibusiso](https://github.com/CSh0113)
