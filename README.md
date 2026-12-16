@@ -37,3 +37,11 @@ Live site: [pmg-hotel.co.za](https://pmg-hotel.co.za)
 </div>
 
 <!-- # Challenges -->
+
+## Contributors
+
+* [Takunda](https://github.com/TK-exeNotFound)
+* [David](https://github.com/fr3d700)
+*  [Tumisang](https://github.com/TumisangTsheole)
+* [CSH Innovations Co.](https://github.com/CSh0113)
+* [Dion](https://github.com/hypertext1)
